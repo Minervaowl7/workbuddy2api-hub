@@ -349,6 +349,8 @@ python -X utf8 tests/run_all.py realm      # 只跑名字里含 realm 的
 
 ### Unreleased
 
+- Go 原生网关对齐 Python 的 11-128 渠道指纹清洗，覆盖 DSH、Claude Code、Codex CLI、TraeCode、OhMyOpenCode 提示词、计费归因头与工具描述，并支持 `WB_PRESERVE_REQUEST_CONTRACT` 与 `WB_SANITIZE_LOOSE_BILLING`。
+
 #### v2.7.1
 
 - 新增 Windows x64 整理版。解压后双击 `WorkBuddy2API.exe`，数据在 `data/`，运行组件在 `internal/`。从旧版迁移前请停服备份，按[迁移指南](https://github.com/niyouqianma/workbuddy2api-hub/blob/v2.7.1/release/windows_clean.md)将数据复制到新目录。
